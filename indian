@@ -267,9 +267,9 @@ https://live.skystream.in/live/kcnksrgod/index.m3u8
 #EXTINF: -1 tvg-id="" tvg-name="K7 Channel" tvg-logo="https://i.postimg.cc/mkKBgxnW/1.webp" group-title="Malayalam Local", K7 Channel
 https://live.skystream.in/live/keralam2742/index.m3u8
 #EXTINF: -1 tvg-id="" tvg-name="GTV" tvg-logo="https://i.postimg.cc/LXgmmYdz/1.png" group-title="Malayalam Local", GTV
-https://play.applelive.in/gtv/gtv.m3u8
+https://applelive.in/gtv/gtv/index.m3u8
 #EXTINF: -1 tvg-id="" tvg-name="GTV Max" tvg-logo="https://i.postimg.cc/NFbJVDNW/1.png" group-title="Malayalam Local", GTV Max
-https://play.applelive.in/gtvmax/gtvmax.m3u8
+https://applelive.in/gtvmax/gtvmax/index.m3u8
 #EXTINF: -1 tvg-id="" tvg-name="New star" tvg-logo="https://i.postimg.cc/FFGWpJ3P/1.webp" group-title="Malayalam Local", New star
 https://live.skystream.in/live/newsstar2924/index.m3u8
 #EXTINF: -1 tvg-id="" tvg-name="VTV" tvg-logo="https://i.postimg.cc/vZfKp1DY/1.jpg" group-title="Malayalam Local", VTV
