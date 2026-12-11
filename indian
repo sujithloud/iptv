@@ -307,7 +307,7 @@ https://srvx.nellaiiptv.com/restream/4vwghq/index.m3u8
 #EXTINF: -1 tvg-id="" tvg-name="golive" tvg-logo="https://i.ibb.co/0RkJpBCH/DTV.jpg" group-title="Malayalam Local", DTV
 https://live.applelive.in/dtv/dtv/index.m3u8
 #EXTINF: -1 tvg-id="" tvg-name="Nattuvartha" tvg-logo="https://i.ibb.co/SCsPFc8/Nattuvartha.jpg" group-title="Malayalam Local", Nattuvartha
-https://live.applelive.in/dtv/dtv/index.m3u8
+https://live.skystream.in/live/nattuvartha5945/index.m3u8
 
 
 #EXTINF: -1 tvg-name="Willow Sports" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/willow_sports_stacked_logo_full_white.png" group-title="Sports", Willow Sports
