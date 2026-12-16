@@ -140,6 +140,8 @@ https://livetv.sinuostech.com/myfintv/index.m3u8?dvr
 https://d2gvyg6lvauoko.cloudfront.net/230226/bigtvmalyalam/chunks.m3u8
 
 
+#EXTINF: -1 tvg-id="" tvg-name="Metro" tvg-logo="https://i.postimg.cc/Hk4PdwHz/1.webp" group-title="Malayalam Local", Metro Kochi
+https://live.skystream.in/live/metrokochi/index.m3u8
 #EXTINF: -1 tvg-id="" tvg-name="GlobeON" tvg-logo="https://i.postimg.cc/9MRCLPkr/1.png" group-title="Malayalam Local", GlobeON Television
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a601fea1-61b5-4728-9b35-3d94f236e1f5/index.m3u8
 #EXTINF: -1 tvg-id="" tvg-name="Koickal News" tvg-logo="https://i.postimg.cc/8C25BgVK/1.png" group-title="Malayalam Local", Koickal News
