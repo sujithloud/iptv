@@ -140,6 +140,8 @@ https://livetv.sinuostech.com/myfintv/index.m3u8?dvr
 https://d2gvyg6lvauoko.cloudfront.net/230226/bigtvmalyalam/chunks.m3u8
 
 
+#EXTINF: -1 tvg-id="" tvg-name="Amma Vision" tvg-logo="https://i.ibb.co/VWs3dCM5/Amma-Vision.jpg" group-title="Malayalam Local", Amma Vision
+https://live.applelive.in/ammavision/ammavision/index.m3u8
 #EXTINF: -1 tvg-id="" tvg-name="Metro" tvg-logo="https://i.postimg.cc/Hk4PdwHz/1.webp" group-title="Malayalam Local", Metro Kochi
 https://live.skystream.in/live/metrokochi/index.m3u8
 #EXTINF: -1 tvg-id="" tvg-name="GlobeON" tvg-logo="https://i.postimg.cc/9MRCLPkr/1.png" group-title="Malayalam Local", GlobeON Television
