@@ -276,8 +276,8 @@ https://hd.singamcloud.in/teakvision/teakvision/index.m3u8
 https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
 #EXTINF: -1 tvg-id="" tvg-name="CCNET" tvg-logo="https://i.imgur.com/3F3gAhC.png" group-title="Malayalam Local", CCNET
 https://live.skystream.in/live/ccnet7082/index.m3u8
-#EXTINF: -1 tvg-id="" tvg-name="KCN Kasaragod" tvg-logo="https://i.postimg.cc/prfsGhDw/1.png" group-title="Malayalam Local", KCN Kasaragod
-https://live.skystream.in/live/kcnksrgod/index.m3u8
+#EXTINF: -1 tvg-id="" tvg-name="Global" tvg-logo="https://i.ibb.co/TxFDP8Cz/Globaltvhd.jpg" group-title="Malayalam Local", Global TV
+https://applelive.in/globaltv/globaltv/index.m3u8
 #EXTINF: -1 tvg-id="" tvg-name="K7 Channel" tvg-logo="https://i.postimg.cc/mkKBgxnW/1.webp" group-title="Malayalam Local", K7 Channel
 https://live.skystream.in/live/keralam2742/index.m3u8
 #EXTINF: -1 tvg-id="" tvg-name="GTV" tvg-logo="https://i.postimg.cc/LXgmmYdz/1.png" group-title="Malayalam Local", GTV
